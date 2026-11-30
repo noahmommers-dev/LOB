@@ -1,0 +1,563 @@
+/* Basis */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0a0a0a;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.5),
+            rgba(0, 0, 0, 0.5)
+        ),
+        url("tropical achtergrond 3.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    margin: 15px;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+p {
+    color: white;
+    margin-top: 0;
+    margin-bottom: 18px;
+    line-height: 1.6;
+}
+
+h1 {
+    color: white;
+    font-size: 3em;
+    letter-spacing: 2px;
+    text-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
+}
+
+h2 {
+    color: white;
+    font-size: 2.5em;
+    text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+    letter-spacing: 2px;
+}
+
+h3 {
+    color: white;
+    line-height: 1.4;
+}
+
+h1,
+h2,
+h3 {
+    overflow-wrap: anywhere;
+}
+
+ul,
+ol {
+    color: white;
+    line-height: 1.7;
+}
+
+li {
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+li:hover {
+    transform: translateX(8px);
+    color: #04d3f3;
+}
+
+::selection {
+    background-color: #00ffff;
+    color: #0a0a0a;
+}
+
+/* Toegankelijkheid */
+
+.skip-link {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 100;
+    padding: 12px 18px;
+    background-color: #00ffff;
+    color: #0a0a0a;
+    border-radius: 6px;
+    transform: translateY(-200%);
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+}
+
+a:focus-visible {
+    outline: 2px solid #00ffff;
+    outline-offset: 5px;
+}
+
+/* Header */
+
+.site-header {
+    max-width: 1200px;
+    margin: 35px auto;
+    padding: 30px;
+
+    background-color: rgba(0, 0, 0, 0.8);
+    border: 3px solid #00ffff;
+    border-radius: 15px;
+
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+}
+
+.site-header h1 {
+    margin-top: 10px;
+    margin-bottom: 15px;
+    line-height: 1.15;
+}
+
+.bovenregel {
+    color: #00ffff;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.ondertitel {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Navigatie */
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+    margin-bottom: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    border-bottom: 2px solid transparent;
+
+    transition:
+        color 0.3s ease,
+        background-color 0.3s ease,
+        border-color 0.3s ease;
+}
+
+nav a:hover {
+    color: #00ffff;
+    border-bottom-color: #00ffff;
+}
+
+nav .actief {
+    background-color: #04d3f3;
+    color: #0a0a0a;
+}
+
+/* Donkere contentkaarten uit jouw eigen stijl */
+
+.game-pagina {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 30px;
+
+    background-color: rgba(0, 0, 0, 0.85);
+    border-radius: 15px;
+    border: 3px solid #00ffff;
+
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.game-uitleg {
+    width: 100%;
+    max-width: 900px;
+    min-width: 0;
+}
+
+.game-uitleg h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.game-uitleg p {
+    color: white;
+    margin-bottom: 18px;
+    font-weight: bold;
+}
+
+.label {
+    color: #00ffff;
+    letter-spacing: 1px;
+}
+
+/* Links in knopstijl */
+
+.game-link {
+    color: #0a0a0a;
+    display: inline-block;
+    background-color: #04d3f3;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 5px;
+    font-weight: bold;
+
+    transition:
+        background-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.game-link:hover {
+    background-color: #00ffff;
+    transform: scale(1.05);
+}
+
+/* Stripsectie */
+
+.strip-sectie {
+    max-width: 1200px;
+    margin: 50px auto;
+}
+
+section {
+    scroll-margin-top: 20px;
+}
+
+.sectie-kop {
+    margin-bottom: 25px;
+    padding: 24px 30px;
+
+    background-color: rgba(0, 0, 0, 0.85);
+    border: 3px solid #00ffff;
+    border-radius: 15px;
+
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+}
+
+.sectie-kop h2 {
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.sectie-kop p {
+    margin-bottom: 0;
+}
+
+/* Zes losse panelen in een CSS-grid */
+
+.strip-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    align-items: start;
+}
+
+.strip-panel {
+    min-width: 0;
+    margin: 0;
+    padding: 12px;
+
+    background-color: rgba(0, 0, 0, 0.9);
+    border: 3px solid #00ffff;
+    border-radius: 15px;
+
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* Afbeeldingen in jouw stijl */
+
+img {
+    border-radius: 20px;
+    border: 3px solid white;
+    display: block;
+    max-width: 100%;
+    height: auto;
+
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.strip-panel img {
+    width: 100%;
+    height: auto;
+
+    /*
+       Geen vaste hoogte en geen uitsnede:
+       alle tekstballonnen blijven zichtbaar.
+    */
+}
+
+/* Onderschriften */
+
+.strip-panel figcaption {
+    padding: 18px 5px 5px;
+}
+
+.fase {
+    display: inline-block;
+    padding: 4px 10px;
+    margin-bottom: 10px;
+
+    color: #00ffff;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    border: 1px solid #00ffff;
+    border-radius: 5px;
+}
+
+.strip-panel h3 {
+    margin: 0 0 10px;
+    font-size: 21px;
+    color: white;
+
+    text-shadow: 0 0 10px rgba(0, 255, 255, 0.4);
+}
+
+.strip-panel p {
+    margin-bottom: 5px;
+    font-size: 15px;
+}
+
+/* Toekomstgedeelte */
+
+.over-mij p,
+.over-mij li {
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.7;
+}
+
+.over-mij h3 {
+    width: fit-content;
+    padding-bottom: 6px;
+    margin-bottom: 15px;
+
+    font-size: 26px;
+    color: #00ffff;
+
+    border-bottom: 3px solid #00ffff;
+    text-shadow: 0 0 10px rgba(0, 255, 255, 0.4);
+}
+
+.over-mij li::marker {
+    color: #00ffff;
+}
+
+.over-mij li:hover {
+    color: #00ffff;
+}
+
+.hobby-lijst {
+    padding-left: 25px;
+    margin-bottom: 25px;
+}
+
+.hobby-lijst li {
+    margin-bottom: 8px;
+}
+
+.hobby-lijst li:last-child {
+    margin-bottom: 0;
+}
+
+/* Footer */
+
+footer {
+    max-width: 1200px;
+    margin: 30px auto 15px;
+    text-align: center;
+    padding: 20px;
+
+    background-color: rgba(0, 0, 0, 0.85);
+    border: 2px solid #00ffff;
+    border-radius: 15px;
+}
+
+footer p {
+    color: white;
+    margin-bottom: 0;
+}
+
+/* Animatie uit jouw eigen website */
+
+@keyframes verschijnen {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+header,
+section {
+    animation: verschijnen 0.8s ease;
+}
+
+/* Hover-effecten alleen voor apparaten met een muis */
+
+@media (hover: hover) and (pointer: fine) {
+    .game-pagina:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 30px rgba(0, 255, 255, 0.4);
+    }
+
+    .strip-panel:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 15px 30px rgba(0, 255, 255, 0.4);
+    }
+
+    .strip-panel img:hover {
+        transform: translateY(-3px) scale(1.02);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+    }
+}
+
+/* Tablet */
+
+@media (max-width: 1050px) {
+    .strip-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    h1 {
+        font-size: 2.5em;
+    }
+
+    h2 {
+        font-size: 2em;
+    }
+}
+
+/* Telefoon */
+
+@media (max-width: 700px) {
+    body {
+        margin: 10px;
+        background-attachment: scroll;
+    }
+
+    .site-header {
+        margin: 20px auto;
+        padding: 22px 18px;
+    }
+
+    h1 {
+        font-size: 2em;
+        letter-spacing: 1px;
+    }
+
+    h2 {
+        font-size: 1.7em;
+        letter-spacing: 1px;
+    }
+
+    .ondertitel {
+        font-size: 17px;
+    }
+
+    nav {
+        gap: 8px;
+    }
+
+    nav a {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+
+    .game-pagina {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+        margin: 25px auto;
+        padding: 22px 18px;
+    }
+
+    .strip-sectie {
+        margin: 30px auto;
+    }
+
+    .sectie-kop {
+        padding: 22px 18px;
+    }
+
+    .strip-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .strip-panel {
+        padding: 10px;
+    }
+
+    .over-mij p,
+    .over-mij li {
+        font-size: 17px;
+    }
+
+    .over-mij h3 {
+        font-size: 23px;
+    }
+
+    footer {
+        font-size: 14px;
+    }
+}
+
+/* Bewegingsvoorkeur van de bezoeker respecteren */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .game-pagina:hover,
+    .strip-panel:hover,
+    .strip-panel img:hover,
+    .game-link:hover,
+    li:hover {
+        transform: none;
+    }
+}
